@@ -27,7 +27,7 @@
 近期工作围绕 **AI 对话与富有表现力的语音交互**展开，将这些能力用于提醒、旅行规划与多人协作。我关注清晰易用的界面，也重视应用行为的稳定性。
 
 - 🛠️ **正在构建：** AI 桌面助手 · 协作 Web 应用 · Android 应用
-- 🎙️ **技术方向：** 大语言模型流式回复 · GPT-SoVITS · 实时协作
+- 🎙️ **技术方向：** 大语言模型流式回复 · Fish Audio 与 GPT-SoVITS · 实时协作
 - 🧠 **持续探索：** AI Agent · 语音交互 · RAG
 
 ---
@@ -36,9 +36,9 @@
 
 ### [Closure](https://github.com/lyclccylcq/Closure)
 
-支持流式 AI 对话与 GPT-SoVITS 情感语音的桌面助手，提供日程、截止日期和工作休息提醒。
+具有 Codex 风格聊天工作台的动画桌宠，支持流式多轮对话、Fish／本地语音、时段天气问候与日常提醒。在工作台点击可露，可通过文字与语音查询 API 消耗及手动同步后的估算余额。
 
-**Java 21 · JavaFX · Swing · GPT-SoVITS**
+**Java 21 · JavaFX · Swing · Fish Audio · GPT-SoVITS**
 
 ### [Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)
 

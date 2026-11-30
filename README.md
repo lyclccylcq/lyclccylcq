@@ -27,7 +27,7 @@ I'm **Yukina**. I build **desktop, mobile and collaborative web applications** w
 My current work connects **AI conversations and expressive voice interfaces** with tools for reminders, travel planning and collaboration. I care about making these features useful through clear interfaces and reliable application behavior.
 
 - 🛠️ **Building:** AI desktop companions · Collaborative web apps · Android apps
-- 🎙️ **Working with:** Streaming LLM replies · GPT-SoVITS · Real-time collaboration
+- 🎙️ **Working with:** Streaming LLM replies · Fish Audio & GPT-SoVITS · Real-time collaboration
 - 🧠 **Exploring:** AI agents · Voice interaction · RAG
 
 ---
@@ -36,9 +36,9 @@ My current work connects **AI conversations and expressive voice interfaces** wi
 
 ### [Closure](https://github.com/lyclccylcq/Closure)
 
-A desktop AI companion with streaming conversations, expressive GPT-SoVITS speech, and reminders for schedules, deadlines and work breaks.
+An animated AI desktop companion with a Codex-style chat workbench, streaming multi-turn conversations, Fish/local TTS, time-and-weather greetings, and everyday reminders. Click the workbench character for text-and-voice API cost reports and balance estimates after manual synchronization.
 
-**Java 21 · JavaFX · Swing · GPT-SoVITS**
+**Java 21 · JavaFX · Swing · Fish Audio · GPT-SoVITS**
 
 ### [Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)
 
