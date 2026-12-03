@@ -36,9 +36,11 @@
 
 ### [Closure](https://github.com/lyclccylcq/Closure)
 
-具有 Codex 风格聊天工作台的动画桌宠，支持流式多轮对话、Fish／本地语音、时段天气问候与日常提醒。在工作台点击可露，可通过文字与语音查询 API 消耗及手动同步后的估算余额。
+启动只显示动画桌宠，从角色菜单打开 Codex 风格的聊天工作台，支持流式多轮对话、本地会话与记忆、Fish／本地语音、时段天气问候及日常提醒。点击工作台可露，可取得文字与语音 API 消耗短报；OpenAI 余额按手动同步值估算。
 
-**Java 21 · JavaFX · Swing · Fish Audio · GPT-SoVITS**
+运行期间，上线时及每 12 小时后台检查 Tibo 的公开 Codex 重置公告，问候结束后再简短播报，来源保留在设置页。桌面启动器校验缓存后直接运行 JVM，课表 AI 仅在本地解析需要兜底时初始化。
+
+**Java 21 · JavaFX · Swing · SQLite · Fish Audio · GPT-SoVITS**
 
 ### [Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)
 

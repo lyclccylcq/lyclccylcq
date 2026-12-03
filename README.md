@@ -36,9 +36,11 @@ My current work connects **AI conversations and expressive voice interfaces** wi
 
 ### [Closure](https://github.com/lyclccylcq/Closure)
 
-An animated AI desktop companion with a Codex-style chat workbench, streaming multi-turn conversations, Fish/local TTS, time-and-weather greetings, and everyday reminders. Click the workbench character for text-and-voice API cost reports and balance estimates after manual synchronization.
+An animated AI desktop companion with a Codex-style workbench opened from the pet's menu. Supports streaming multi-turn chat, local sessions and memory, Fish/local TTS, time-and-weather greetings and reminders. Click the workbench character for API spend reports and OpenAI balance estimates based on a manually synchronized balance.
 
-**Java 21 · JavaFX · Swing · Fish Audio · GPT-SoVITS**
+Tibo's public Codex reset announcements are checked in the background at startup and every 12 hours while running. Brief notices follow the greeting, with sources kept in settings. The desktop launcher uses a validated direct-JVM cache; course-import AI initializes only when local parsing needs help.
+
+**Java 21 · JavaFX · Swing · SQLite · Fish Audio · GPT-SoVITS**
 
 ### [Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)
 
