@@ -8,8 +8,8 @@
 <h1 align="center"><samp>Hi! I'm Yukina.</samp> 👋</h1>
 
 <p align="center">
-  <strong>Java 与 Android · AI Agent · 语音与 RAG · 全栈开发</strong><br>
-  把想法做成服务工作、规划与日常生活的实用工具。
+  <strong>Java · Python · TypeScript · JavaScript</strong><br>
+  我开发桌面、Android 和 Web 应用，解决自己写代码、健身和备考时遇到的问题。
 </p>
 
 <p align="center">
@@ -20,39 +20,36 @@
 
 ---
 
-## 👋 关于我
+## ✨ 最近在做
 
-我是 **Yukina**，使用 **Java/Android 与 TypeScript** 构建**桌面、移动端与协作 Web 应用**。
+我把 **Evolve** 和 **Logos** 接入了 **Closure** 的 [**Lambda 工作台**](https://github.com/lyclccylcq/Closure/blob/main/docs/user-guide.md#evolve-与-logos)。现在不用离开电脑，就能查看这周的训练安排和今天的阅读任务。取消一场还没开始的训练，或把某一章标为已读，都要等我确认后才会同步。
 
-近期工作围绕 **AI 对话与富有表现力的语音交互**展开，将这些能力用于提醒、旅行规划与多人协作。我关注清晰易用的界面，也重视应用行为的稳定性。
+### [Closure](https://github.com/lyclccylcq/Closure) · AI 桌宠
 
-- 🛠️ **正在构建：** AI 桌面助手 · 协作 Web 应用 · Android 应用
-- 🎙️ **技术方向：** 大语言模型流式回复 · Fish Audio 与 GPT-SoVITS · 实时协作
-- 🧠 **持续探索：** AI Agent · 语音交互 · RAG
+双击可露就能接着上次的话题聊，连写到一半的草稿也还在。在 Lambda 里，可以查看和修正她对每个项目的记忆，也能逐行查看本地 Git 改动。回到桌面，可露会提醒我快到期的任务，每天首次启动时还会用语音介绍三个 GitHub 热门项目。
+
+**Java 21 · JavaFX · Swing · SQLite · Fish Audio · GPT-SoVITS** · [查看 Lambda 界面](https://github.com/lyclccylcq/Closure/blob/main/docs/images/workbench.png)
+
+### [Evolve](https://github.com/lyclccylcq/Evolve) · Android 训练与饮食记录
+
+练完一组就记下重量和次数，休息时看倒计时，吃饭时拍照估算热量和营养。今天临时改在家练？AI 教练可以按手边的器材推荐替代动作。确认时只改今天的安排，原来的周计划不受影响。
+
+**Java · Android · Python · FastAPI · SQLite** · [查看应用截图](https://github.com/lyclccylcq/Evolve/tree/main/docs/screenshots)
+
+### [Logos](https://github.com/lyclccylcq/Logos) · 技术面试学习平台
+
+小组成员一起收集文章、编写练习题，每个人都有独立的阅读计划和复习队列。Android 学习路线分为 12 个阶段，从应用运行原理学到面试实战。模拟面试时，还可以让 AI 根据回答继续追问。
+
+**JavaScript · React · Node.js · SQLite** · [打开 Logos 工作台](https://lyclccylcq.github.io/Logos/) · 需邀请注册
 
 ---
 
-## ✨ 精选项目
+## 🧭 其他项目
 
-### [Closure](https://github.com/lyclccylcq/Closure)
-
-启动只显示动画桌宠，从角色菜单打开 Codex 风格的聊天工作台，支持流式多轮对话、本地会话与记忆、Fish／本地语音、时段天气问候及日常提醒。点击工作台可露，可取得文字与语音 API 消耗短报；OpenAI 余额按手动同步值估算。
-
-运行期间，上线时及每 12 小时后台检查 Tibo 的公开 Codex 重置公告，问候结束后再简短播报，来源保留在设置页。桌面启动器校验缓存后直接运行 JVM，课表 AI 仅在本地解析需要兜底时初始化。
-
-**Java 21 · JavaFX · Swing · SQLite · Fish Audio · GPT-SoVITS**
-
-### [Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)
-
-结合共享行程、路线规划与 AI 辅助编辑的协作旅行工具；行程修改由用户审核确认，并支持浏览器之间的语音通话。
-
-**TypeScript · Node.js · SQLite · Server-Sent Events · WebRTC**
-
-### [BybookPro](https://github.com/lyclccylcq/BybookPro)
-
-使用 Java 开发的 Android 应用，提供内容浏览、预约、订单流程与社区功能。
-
-**Java · Android · ViewBinding · RecyclerView**
+- **[Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)** · 和朋友在同一张地图和时间轴上规划行程，边用 WebRTC 语音通话边调整路线，预览 AI 的修改建议后再决定是否采用。[观看 4 分钟演示](https://lyclccylcq.github.io/wayline-film/)
+- **[Luma STT Test Lab](https://github.com/lyclccylcq/luma-stt-test-lab)** · 用 Whisper 离线转写中英文语音，再用本地 Qwen 测试语音助手何时该插话。
+- **[Codex → Claude Workflow](https://github.com/lyclccylcq/codex-claude-workflow)** · 用 Python 把 Codex 拆分的任务交给 Claude 在独立的 Git 工作树中完成，按提交记录检查结果。
+- **[BybookPro](https://github.com/lyclccylcq/BybookPro)** · 用 Java 开发的 Android 应用，支持浏览车型、预约试驾、管理订单和发布社区动态。
 
 ---
 
@@ -60,12 +57,15 @@
 
 <p>
   <img src="assets/badges/java.svg" alt="Java" height="20">
+  <img src="assets/badges/python.svg" alt="Python" height="20">
   <img src="assets/badges/typescript.svg" alt="TypeScript" height="20">
   <img src="assets/badges/javascript.svg" alt="JavaScript" height="20">
   <img src="assets/badges/html5.svg" alt="HTML5" height="20">
   <img src="assets/badges/css3.svg" alt="CSS3" height="20">
   <br>
   <img src="assets/badges/android.svg" alt="Android" height="20">
+  <img src="assets/badges/fastapi.svg" alt="FastAPI" height="20">
+  <img src="assets/badges/react.svg" alt="React" height="20">
   <img src="assets/badges/nodejs.svg" alt="Node.js" height="20">
   <img src="assets/badges/sqlite.svg" alt="SQLite" height="20">
   <img src="assets/badges/gradle.svg" alt="Gradle" height="20">
@@ -82,4 +82,4 @@
 
 ## 💬 联系与交流
 
-在 [GitHub](https://github.com/lyclccylcq) 查看我的项目与近期开发。
+欢迎浏览[我的全部仓库](https://github.com/lyclccylcq?tab=repositories)，也可以在对应项目里提 Issue。
