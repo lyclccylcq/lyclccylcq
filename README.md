@@ -46,7 +46,7 @@ Study groups build a shared library of articles and practice questions. Each mem
 
 ## 🧭 More projects
 
-- **[Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)** · Plan a trip with friends on a shared map and timeline, chat over a WebRTC voice call and preview AI suggestions before applying them. [Watch the 4-minute demo](https://lyclccylcq.github.io/wayline-film/)
+- **[Wayline](https://github.com/lyclccylcq/Wayline)** · Plan a trip with friends on a shared map and timeline, chat over a WebRTC voice call and preview AI suggestions before applying them. [Watch the 4-minute demo](https://lyclccylcq.github.io/wayline-film/)
 - **[Luma STT Test Lab](https://github.com/lyclccylcq/luma-stt-test-lab)** · An offline experiment using Whisper and Qwen to test when a voice assistant should speak up.
 - **[Codex → Claude Workflow](https://github.com/lyclccylcq/codex-claude-workflow)** · A Python toolkit for handing tasks from Codex to Claude in isolated Git worktrees and tracking checks by commit.
 - **[BybookPro](https://github.com/lyclccylcq/BybookPro)** · A Java Android app for browsing cars, booking test drives, managing orders and sharing posts.

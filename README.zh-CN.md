@@ -46,7 +46,7 @@
 
 ## 🧭 其他项目
 
-- **[Wayline](https://github.com/comp4020-agentic-coding-studio/comp4020-final-lyclccylcq)** · 和朋友在同一张地图和时间轴上规划行程，边用 WebRTC 语音通话边调整路线，预览 AI 的修改建议后再决定是否采用。[观看 4 分钟演示](https://lyclccylcq.github.io/wayline-film/)
+- **[Wayline](https://github.com/lyclccylcq/Wayline)** · 和朋友在同一张地图和时间轴上规划行程，边用 WebRTC 语音通话边调整路线，预览 AI 的修改建议后再决定是否采用。[观看 4 分钟演示](https://lyclccylcq.github.io/wayline-film/)
 - **[Luma STT Test Lab](https://github.com/lyclccylcq/luma-stt-test-lab)** · 用 Whisper 离线转写中英文语音，再用本地 Qwen 测试语音助手何时该插话。
 - **[Codex → Claude Workflow](https://github.com/lyclccylcq/codex-claude-workflow)** · 用 Python 把 Codex 拆分的任务交给 Claude 在独立的 Git 工作树中完成，按提交记录检查结果。
 - **[BybookPro](https://github.com/lyclccylcq/BybookPro)** · 用 Java 开发的 Android 应用，支持浏览车型、预约试驾、管理订单和发布社区动态。
